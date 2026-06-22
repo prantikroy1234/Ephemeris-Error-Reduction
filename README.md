@@ -6,8 +6,7 @@ several ensembling strategies including a time-of-day-aware dynamic weighting sc
 
 This repository is the experimentation codebase behind our paper:
 
-> *(Add full citation / DOI here once available — IEEE ICRCICN 2026, "GRU–Transformer–Gaussian Process
-> ensemble for satellite clock & trajectory prediction with calibrated uncertainty estimation")*
+> https://ieeexplore.ieee.org/document/11365009
 
 ## Overview
 
